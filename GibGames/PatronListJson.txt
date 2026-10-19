@@ -79,7 +79,12 @@
 			"DemonicToes",
 			"Vandictovoid",
 			"Alphalily",
-			"Foamythings"
+			"Foamythings",
+			"xX_Ash_Alt_2",
+			"zillagamer_89",
+			"Banethekitsune",
+			"Riplock",
+			"SGDK"
 		]
 	]
 }	
